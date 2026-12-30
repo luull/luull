@@ -1,137 +1,64 @@
-<div align="center">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:202020&height=190&section=header&text=LUULL%27S%20WRAPPED&fontSize=42&fontColor=F7F7F7&fontAlignY=40&desc=ALL-TIME%20DEVELOPER%20EDITION&descSize=14&descColor=C8F13A&descAlignY=67" width="100%" />
+SOFTWARE ENGINEER · FRONTEND DEVELOPER
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:1b1b1b&height=120&section=header&text=LUULL&fontSize=48&fontColor=F5F5F5&fontAlignY=50&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FRONTEND%20DEVELOPER&descSize=12&descAlignY=78&descColor=C8F13A" width="100%" />
+Building useful digital experiences with clean interfaces and thoughtful engineering.
 
-<a href="https://github.com/Luull">
-  <img src="https://img.shields.io/badge/GitHub-Luull-111111?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/Luull?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-Explore-111111?style=for-the-badge&logo=github&logoColor=C8F13A" />
-</a>
-
-<br />
-
-# LUULL'S DEVELOPER WRAPPED
-### ALL-TIME EDITION
-
-*Building useful things for the web — one component, one feature, one commit at a time.*
 
 </div>
-
----
-
 <table>
 <tr>
-<td width="34%" valign="top">
-
-<h3>👋 ABOUT ME</h3>
-
-**Luull**  
-Software Engineer · Frontend Developer
-
-- 💻 Web & mobile development background
-- ⚡ Focused on frontend engineering
-- 🧩 Experienced in building end-to-end systems
-- 🏗️ Worked across 8 software projects/systems
-- 🌱 Always learning and improving
-
-<br />
-
-<h3>🧰 TOOLBOX</h3>
-
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind" />
-
-**Backend & Database**  
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,supabase" />
-
-**Tools**  
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
-
-<br />
-
-<h3>🔗 FIND ME</h3>
-
-- GitHub: [@Luull](https://github.com/Luull)
-- Portfolio: [Add your portfolio URL](https://github.com/Luull)
-
-</td>
-<td width="66%" valign="top">
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:101010,100:202020&height=165&section=header&text=Code.%20Create.%20Repeat.&fontSize=34&fontColor=F7F7F7&fontAlignY=42&desc=Turning%20ideas%20into%20digital%20experiences.&descSize=13&descColor=C8F13A&descAlignY=68" width="100%" />
-
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" bgcolor="#C8F13A">
-
-<sub><b>ALL-TIME GITHUB STATS</b></sub><br />
-<img src="https://github-readme-stats.vercel.app/api?username=Luull&show_icons=true&hide_border=true&bg_color=C8F13A&title_color=111111&text_color=111111&icon_color=111111&ring_color=111111&include_all_commits=true" width="100%" />
-
-</td>
-<td width="50%" align="center" bgcolor="#F36AA6">
-
-<sub><b>CODING STREAK</b></sub><br />
-<img src="https://streak-stats.demolab.com?user=Luull&hide_border=true&background=F36AA6&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=111111&currStreakNum=111111&sideNums=111111&dates=333333" width="100%" />
-
+<td colspan="2" align="left" bgcolor="#C8F13A">
+<h2>👋 ABOUT ME</h2>
+<strong>Hey, I'm Luull.</strong> A software engineer with a web and mobile development background. I enjoy turning ideas into practical products, building interfaces, and solving problems through code.
 </td>
 </tr>
 <tr>
-<td align="center" bgcolor="#B9A5F5">
-
-<sub><b>LANGUAGE BREAKDOWN</b></sub><br />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luull&layout=compact&hide_border=true&bg_color=B9A5F5&title_color=111111&text_color=111111&langs_count=6" width="100%" />
-
+<td width="50%" valign="top" bgcolor="#171717">
+<h3><font color="#C8F13A">🧩 WHAT I DO</font></h3>- Frontend engineering
+- Web application development
+- Reusable UI components
+- API integration
+- End-to-end software projects
 </td>
-<td align="center" bgcolor="#FF713D">
+<td width="50%" valign="top" bgcolor="#171717">
+<h3><font color="#F36AA6">⚙️ MY TOOLKIT</font></h3>Frontend
+React · Next.js · JavaScript · TypeScript · HTML · CSS
 
-<sub><b>PROFILE HIGHLIGHTS</b></sub><br />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Luull&theme=github" width="100%" />
+Backend & Data
+PHP · Laravel · SQL · MySQL · PostgreSQL · Supabase
 
+Tools
+Git · GitHub · Figma · Postman
 </td>
 </tr>
 </table>
-
+✦ GITHUB WRAPPED — ALL TIME
+<table>
+<tr>
+<td width="50%" align="center" valign="middle" bgcolor="#C8F13A">
+<h3>CONTRIBUTION OVERVIEW</h3>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Luull&theme=github_dark" width="100%" alt="GitHub contribution summary" />
+</td>
+<td width="50%" align="center" valign="middle" bgcolor="#F36AA6">
+<h3>CODING STREAK</h3>
+<img src="https://streak-stats.demolab.com?user=Luull&theme=transparent&hide_border=true&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=111111&currStreakNum=111111&sideNums=111111&dates=333333" width="100%" alt="GitHub streak statistics" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle" bgcolor="#B9A5F5">
+<h3>TOP LANGUAGES</h3>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Luull&theme=github_dark" width="100%" alt="Most used languages by repository" />
+</td>
+<td width="50%" align="center" valign="middle" bgcolor="#FF713D">
+<h3>PRODUCTIVE TIME</h3>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Luull&theme=github_dark&utcOffset=7" width="100%" alt="GitHub productive time" />
 </td>
 </tr>
 </table>
-
-## 📈 CONTRIBUTION ACTIVITY
-
+📊 CONTRIBUTION ACTIVITY
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luull&bg_color=101010&color=F5F5F5&line=C8F13A&point=F36AA6&area=true&hide_border=true" width="100%" />
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luull&bg_color=101010&color=F5F5F5&line=C8F13A&point=F36AA6&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="GitHub contribution activity graph" />
 </div>
-
-## ✨ THE DEVELOPER TOOLKIT
-
-<div align="center">
-
-| FRONTEND | BACKEND | DATABASE |
-|:---:|:---:|:---:|
-| React · Next.js · JavaScript · TypeScript · HTML · CSS | PHP · Laravel | SQL · MySQL · PostgreSQL · Supabase |
-
-</div>
-
-## 🎯 WHAT I LIKE BUILDING
-
-- Responsive web applications with thoughtful user experiences.
-- Reusable frontend components and maintainable interfaces.
-- Business workflows, dashboards, and transaction-oriented systems.
-- Products that connect clean design with practical functionality.
-
----
-
-<div align="center">
-
-### THANKS FOR STOPPING BY ✦
-
-*Let's build something meaningful.*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1b1b,100:101010&height=70&section=footer" width="100%" />
-
-</div>
+<div align="center">KEEP BUILDING. KEEP LEARNING. ✦
+Thanks for visiting my corner of GitHub.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:202020,100:101010&height=65&section=footer" width="100%" /></div>
