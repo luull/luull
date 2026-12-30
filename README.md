@@ -1,70 +1,137 @@
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Luull</h1>
-<h3 align="center">Fullstack Developer | React • Next.js • Laravel • Go</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:1b1b1b&height=120&section=header&text=LUULL&fontSize=48&fontColor=F5F5F5&fontAlignY=50&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FRONTEND%20DEVELOPER&descSize=12&descAlignY=78&descColor=C8F13A" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=luull&label=Profile%20views&color=0e75b6&style=flat" alt="luull" />
-</p>
+<a href="https://github.com/Luull">
+  <img src="https://img.shields.io/badge/GitHub-Luull-111111?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/Luull?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-111111?style=for-the-badge&logo=github&logoColor=C8F13A" />
+</a>
 
----
+<br />
 
-### 👨‍💻 About Me
+# LUULL'S DEVELOPER WRAPPED
+### ALL-TIME EDITION
 
-- 💻 Fullstack Developer passionate about building web applications
-- 🎨 Frontend development using React and Next.js
-- ⚙️ Backend development using Laravel and Go
-- 🚀 Interested in building scalable and efficient applications
-- 🌱 Always learning and exploring new technologies
+*Building useful things for the web — one component, one feature, one commit at a time.*
 
-### 🛠️ Tech Stack
-
-#### Frontend
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
-</p>
-
-#### Backend
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-</p>
-
-#### Tools & Database
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-</p>
+</div>
 
 ---
 
-### 📊 GitHub Stats
+<table>
+<tr>
+<td width="34%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luull&show_icons=true&theme=tokyonight&locale=en" alt="luull" />
-</p>
+<h3>👋 ABOUT ME</h3>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=luull&theme=tokyonight" alt="GitHub Streak" />
-</p>
+**Luull**  
+Software Engineer · Frontend Developer
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=luull&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="luull" />
-</p>
+- 💻 Web & mobile development background
+- ⚡ Focused on frontend engineering
+- 🧩 Experienced in building end-to-end systems
+- 🏗️ Worked across 8 software projects/systems
+- 🌱 Always learning and improving
+
+<br />
+
+<h3>🧰 TOOLBOX</h3>
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind" />
+
+**Backend & Database**  
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,supabase" />
+
+**Tools**  
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
+
+<br />
+
+<h3>🔗 FIND ME</h3>
+
+- GitHub: [@Luull](https://github.com/Luull)
+- Portfolio: [Add your portfolio URL](https://github.com/Luull)
+
+</td>
+<td width="66%" valign="top">
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:101010,100:202020&height=165&section=header&text=Code.%20Create.%20Repeat.&fontSize=34&fontColor=F7F7F7&fontAlignY=42&desc=Turning%20ideas%20into%20digital%20experiences.&descSize=13&descColor=C8F13A&descAlignY=68" width="100%" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" bgcolor="#C8F13A">
+
+<sub><b>ALL-TIME GITHUB STATS</b></sub><br />
+<img src="https://github-readme-stats.vercel.app/api?username=Luull&show_icons=true&hide_border=true&bg_color=C8F13A&title_color=111111&text_color=111111&icon_color=111111&ring_color=111111&include_all_commits=true" width="100%" />
+
+</td>
+<td width="50%" align="center" bgcolor="#F36AA6">
+
+<sub><b>CODING STREAK</b></sub><br />
+<img src="https://streak-stats.demolab.com?user=Luull&hide_border=true&background=F36AA6&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=111111&currStreakNum=111111&sideNums=111111&dates=333333" width="100%" />
+
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#B9A5F5">
+
+<sub><b>LANGUAGE BREAKDOWN</b></sub><br />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luull&layout=compact&hide_border=true&bg_color=B9A5F5&title_color=111111&text_color=111111&langs_count=6" width="100%" />
+
+</td>
+<td align="center" bgcolor="#FF713D">
+
+<sub><b>PROFILE HIGHLIGHTS</b></sub><br />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Luull&theme=github" width="100%" />
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+## 📈 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luull&bg_color=101010&color=F5F5F5&line=C8F13A&point=F36AA6&area=true&hide_border=true" width="100%" />
+
+</div>
+
+## ✨ THE DEVELOPER TOOLKIT
+
+<div align="center">
+
+| FRONTEND | BACKEND | DATABASE |
+|:---:|:---:|:---:|
+| React · Next.js · JavaScript · TypeScript · HTML · CSS | PHP · Laravel | SQL · MySQL · PostgreSQL · Supabase |
+
+</div>
+
+## 🎯 WHAT I LIKE BUILDING
+
+- Responsive web applications with thoughtful user experiences.
+- Reusable frontend components and maintainable interfaces.
+- Business workflows, dashboards, and transaction-oriented systems.
+- Products that connect clean design with practical functionality.
 
 ---
 
-<p align="center">
-  <i>Building ideas into reality, one line of code at a time 🚀</i>
-</p>
+<div align="center">
+
+### THANKS FOR STOPPING BY ✦
+
+*Let's build something meaningful.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1b1b1b,100:101010&height=70&section=footer" width="100%" />
+
+</div>
